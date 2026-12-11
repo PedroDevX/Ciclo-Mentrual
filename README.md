@@ -20,16 +20,6 @@ Site privado para acompanhar o ciclo menstrual, feito com HTML, CSS e JavaScript
 2. Abra o `index.html` no navegador.
 3. Toque em **Registrar menstruação** para começar.
 
-Para usar no celular, é preciso hospedar o site (veja abaixo).
-
-## Publicar no GitHub Pages
-
-1. Crie um repositório no GitHub (por exemplo, `meu-ciclo`). O GitHub Pages gratuito exige repositório público, mas ele guarda só o código, nunca os dados.
-2. Em **Add file → Upload files**, envie `index.html`, `style.css`, `app.js` e este `README.md`, soltos na raiz do repositório.
-3. Em **Settings → Pages**, escolha **Deploy from a branch**, selecione a branch `main` e a pasta `/ (root)`, e salve.
-4. Após 1 ou 2 minutos, o site fica disponível em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
-5. No celular, abra o link e use **Adicionar à tela inicial** (menu ⋮ no Chrome do Android; Compartilhar → Adicionar à Tela de Início no Safari do iPhone).
-
 ## Privacidade e armazenamento
 
 - Os dados são salvos no **LocalStorage** do navegador. Nada é enviado para servidores.
