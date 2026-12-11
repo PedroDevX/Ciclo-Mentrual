@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1A0710">
+<title>Meu Ciclo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="lock" hidden><form id="lockForm" class="card"><h2 style="justify-content:center">🔒 Meu Ciclo</h2><div class="field"><label for="lockPw">Senha de acesso</label><input type="password" id="lockPw" autocomplete="current-password" required></div><div class="form-error" id="lockErr" role="alert"></div><button class="btn primary" style="width:100%">Entrar</button></form></div>
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Menu principal">
+    <div class="logo"><div class="logo-mark" id="logoMark" aria-hidden="true"></div><div><b>Meu Ciclo</b><small>Acompanhamento do ciclo</small></div></div>
+    <nav class="nav" id="nav" aria-label="Seções"></nav>
+    <div class="side-note"><b id="sideNoteTitle"></b>Seus registros ficam salvos neste navegador. Evite limpar os dados do site para não perder suas informações.</div>
+  </aside>
+  <div class="scrim" data-act="closeNav"></div>
+  <main class="main" id="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" data-act="openNav" aria-label="Abrir menu" id="menuBtn"></button>
+      <div class="ttl"><h1 id="pageTitle"></h1><p id="pageSub"></p></div>
+      <div class="top-actions"><span class="save-ind" id="saveInd" role="status"><i></i><span>Carregando…</span></span><button class="btn primary" data-act="newPeriod" id="btnNew"></button></div>
+    </header>
+    <div id="banners"></div>
+    <div id="content"></div>
+  </main>
+</div>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+<div id="toasts" aria-live="polite"></div>
+<div id="tip" role="tooltip"></div>
+<script src="app.js"></script>
+</body>
+</html>
